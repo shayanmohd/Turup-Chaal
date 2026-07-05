@@ -1,0 +1,86 @@
+# ---------------------------------------------------------------------------
+# Unity generated folders and files
+# ---------------------------------------------------------------------------
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+ExportedObj/
+.consulo/
+crashlytics-build.properties
+sysinfo.txt
+
+# Auto generated project and solution files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.apk
+*.aab
+*.unitypackage
+
+# ---------------------------------------------------------------------------
+# Editors and OS
+# ---------------------------------------------------------------------------
+.vs/
+.idea/
+.vscode/
+.gradle/
+.DS_Store
+*~
+
+# ---------------------------------------------------------------------------
+# Secrets - never commit signing material or credentials
+# ---------------------------------------------------------------------------
+*.keystore
+*.jks
+*.pass
+BuildScripts/
+build.sh
+SETUP_STEPS.txt
+
+# ---------------------------------------------------------------------------
+# Third-party SDKs (import these separately, see the README)
+# ---------------------------------------------------------------------------
+Assets/Photon/
+Assets/Photon.meta
+Assets/GoogleMobileAds/
+Assets/GoogleMobileAds.meta
+Assets/ExternalDependencyManager/
+Assets/ExternalDependencyManager.meta
+Assets/PlayServicesResolver/
+Assets/PlayServicesResolver.meta
+Assets/Plugins/iOS/
+Assets/Plugins/iOS.meta
+.admob_backup/
+
+# ---------------------------------------------------------------------------
+# Unrelated local tooling and media (not part of the game)
+# ---------------------------------------------------------------------------
+.venv/
+.venv_local/
+.venv_sys/
+__pycache__/
+*.pyc
+plot_grammar_growth.py
+grammar_growth_chart.png
+tempCodeRunnerFile.python
+Testrun/
+*.mp4
+logo-icon/
+Playing Cards/
